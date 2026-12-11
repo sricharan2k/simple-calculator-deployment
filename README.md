@@ -44,7 +44,7 @@ Verify it is running:
 bash
 curl http://localhost:8080
 
-DEPLOYMENY OF APP in kubernetes 
+DEPLOYMENT OF APP in kubernetes 
 
 After packaging the application into a Docker image and pushing it to a container registry, Kubernetes is used to orchestrate, scale, and expose the application. Instead of manually managing containers on a single host, Kubernetes uses declarative YAML manifests to maintain the desired state of the application across a cluster.
 
